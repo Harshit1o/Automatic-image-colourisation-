@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">Original Image</div>
+            <div class="card-body image-container">
+                <img src="{{ image.original_image.url }}" alt="Original">
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">Colorized Image</div>
+            <div class="card-body image-container">
+                <img src="{{ image.colorized_image.url }}" alt="Colorized">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="text-center mt-4">
+    <a href="/" class="btn btn-secondary">Upload Another</a>
+</div>
+{% endblock %}
